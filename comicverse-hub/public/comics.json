@@ -1,0 +1,34 @@
+{
+  "featured": [
+    {
+      "title": "Spider_man",
+      "image": "",
+      "description": "Ms. Marvel, Squirrel Girl और उनके दोस्त एक नई चुनौती का सामना कर रहे हैं।"
+    },
+    
+    {
+      "title": "Shadow Reign",
+      "image": "https://static1.cbrimages.com/wordpress/wp-content/uploads/2023/05/solo-leveling-season-2-anime-preview.jpg",
+      "description": "Dark forces spread across the city, but hope remains."
+    },
+    {
+      "title": "Battle of Nexus",
+      "image": "https://via.placeholder.com/800x400?text=Battle+of+Nexus",
+      "description": "Heroes clash in the ultimate multiverse showdown."
+    }
+  ],
+  "characters": [
+    {
+      "name": "Omega",
+      "image": "https://via.placeholder.com/200x200?text=Omega"
+    },
+    {
+      "name": "Shadow",
+      "image": "https://via.placeholder.com/200x200?text=Shadow"
+    },
+    {
+      "name": "Nova",
+      "image": "https://via.placeholder.com/200x200?text=Nova"
+    }
+  ]
+}
